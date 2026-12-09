@@ -2,9 +2,10 @@
    ملفات الموقع (الصفحات و CSS و JS والصور): الشبكة الأول، ولو فشلت من الكاش،
    عشان أي تحديث يوصل كامل من أول زيارة. الخطوط: من الكاش الأول (مش بتتغيّر).
    غيّر VERSION لو عايز تمسح الكاش القديم كله. */
-var VERSION = "c3-v6";
-var PAGES = ["index", "basata", "fit-out", "court-building", "padel", "contact", "privacy"];
-var PRECACHE = ["./", "assets/css/style.css", "assets/js/config.js", "assets/js/main.js", "assets/img/c3-logo.svg"]
+var VERSION = "c3-v8";
+var PAGES = ["index", "basata", "fit-out", "court-building", "padel", "contact", "privacy",
+  "opportunities", "opportunity-basata", "opportunity-padel"];
+var PRECACHE = ["./", "assets/css/style.css", "assets/js/config.js", "assets/js/main.js", "assets/img/c3-logo.svg", "assets/img/c3-branch-scene-480.webp", "assets/img/c3-branch-scene-960.webp"]
   .concat(PAGES.map(function (p) { return p + ".html"; }))
   .concat(PAGES.map(function (p) { return "en/" + p + ".html"; }));
 

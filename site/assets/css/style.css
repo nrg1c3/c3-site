@@ -358,3 +358,16 @@ html[dir="rtl"] .field input[type="tel"] { text-align: right; }
   .skip-link { color: var(--c-bg); }
   .img-placeholder { color: var(--c-muted-2); }
 }
+
+
+/* جداول الأرقام في صفحات الفرص */
+.table-wrap{overflow-x:auto;border:1px solid var(--c-border);border-radius:var(--radius-sm);background:var(--c-surface);margin:18px 0}
+.numbers-table{width:100%;border-collapse:collapse;font-size:.95rem}
+.numbers-table th,.numbers-table td{padding:11px 14px;border-bottom:1px solid var(--c-border);text-align:start;white-space:nowrap}
+.numbers-table th{color:var(--c-muted-2);font-weight:600;font-size:.85rem}
+.numbers-table tbody tr:last-child td{border-bottom:0}
+
+/* صورة مشهد توضيحي في قسم الوكلاء */
+.branch-scene{margin:22px auto 26px;max-width:760px}
+.branch-scene img{width:100%;height:auto;display:block;border-radius:var(--radius);background:var(--c-soft-2)}
+.branch-scene figcaption{font-size:.9rem;color:var(--c-muted);margin-top:8px;text-align:center}
