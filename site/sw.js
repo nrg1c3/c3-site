@@ -2,7 +2,7 @@
    ملفات الموقع (الصفحات و CSS و JS والصور): الشبكة الأول، ولو فشلت من الكاش،
    عشان أي تحديث يوصل كامل من أول زيارة. الخطوط: من الكاش الأول (مش بتتغيّر).
    غيّر VERSION لو عايز تمسح الكاش القديم كله. */
-var VERSION = "c3-v15";
+var VERSION = "c3-v16";
 var PAGES = ["index", "basata", "fit-out", "court-building", "padel", "contact", "privacy",
   "opportunities", "opportunity-basata", "opportunity-padel"];
 var PRECACHE = ["./", "assets/css/style.css", "assets/js/config.js", "assets/js/main.js", "assets/img/c3-logo.svg", "assets/img/c3-branch-scene-480.webp", "assets/img/c3-branch-scene-960.webp", "assets/img/basata-agent-after-640.webp", "assets/img/basata-agent-after-1280.webp", "assets/img/basata-agent-front-640.webp", "assets/img/basata-agent-front-1280.webp", "assets/img/basata-agent-inside-640.webp", "assets/img/basata-agent-inside-1280.webp", "assets/img/basata-agent-cabinet-640.webp", "assets/img/basata-agent-cabinet-1280.webp", "assets/img/basata-agent-entrance-640.webp", "assets/img/basata-agent-entrance-1280.webp"]
