@@ -311,6 +311,8 @@ html[dir="rtl"] .field input[type="tel"] { text-align: right; }
 .site-footer li { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; min-height: 48px; }
 .site-footer .todo { background: rgba(255,244,214,.95); }
 .footer-bottom { border-top: 1px solid rgba(255,255,255,.14); margin-top: 28px; padding-top: 16px; font-size: .85rem; opacity: .75; }
+.footer-powered { margin-top: 10px; font-size: .72rem; letter-spacing: .1em; text-transform: uppercase; opacity: .6; line-height: 1.9; }
+.footer-powered span { display: block; }
 
 /* ---------- Floating WhatsApp + booking bar ---------- */
 .wa-float {
