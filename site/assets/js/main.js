@@ -17,10 +17,10 @@
     a.rel = "noopener";
   });
 
-  // أزرار الحجز: <a data-booking>
+  // أزرار الحجز: <a data-booking> — كلها على واتساب بنص جاهز (مفيش بوت حجز)
   var bookingText = isAr ? "مرحبًا، عايز أحجز ملعب بادل." : "Hello, I'd like to book a padel court.";
   document.querySelectorAll("[data-booking]").forEach(function (a) {
-    a.href = cfg.BOOKING_URL ? cfg.BOOKING_URL : waLink(bookingText);
+    a.href = waLink(a.getAttribute("data-wa-text") || bookingText);
     a.target = "_blank";
     a.rel = "noopener";
   });

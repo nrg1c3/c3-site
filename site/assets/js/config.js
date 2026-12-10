@@ -5,8 +5,7 @@ window.C3_CONFIG = {
   WHATSAPP_NUMBER: "201508917780",
   WHATSAPP_DISPLAY: "01508917780",
 
-  // بوت الحجز (n8n) — كل أزرار "احجز" بتفتحه. لو اتشال، الأزرار بترجع تفتح واتساب.
-  BOOKING_URL: "https://api.nrg-egypt.com/webhook/5014eaed-9472-4f9d-9381-3d44c8b681c2/chat",
+  // حجز الملاعب: كل أزرار "احجز" بتروح واتساب بنص جاهز. (بوت الحجز القديم اتشال — كان بيرجّع 404)
 
   // صفحة فيسبوك C3 Franchise
   FACEBOOK_URL: "https://www.facebook.com/C3Franchise/",
