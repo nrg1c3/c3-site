@@ -35,6 +35,16 @@ html[dir="rtl"] .hero--div h1 { max-inline-size: 16ch; }
   background: var(--c-surface); border: var(--line) solid var(--c-border); border-radius: var(--radius-lg);
   padding: var(--s-5);
 }
+.port-head { display: flex; align-items: center; gap: var(--s-3); }
+.port-head h3 { min-inline-size: 0; }
+.port-logo {
+  inline-size: 44px; block-size: 44px; flex: 0 0 auto;
+  border-radius: 12px; object-fit: cover; background: #1B3A57;
+}
+.port-logo--mark {
+  display: grid; place-items: center; border: var(--line) solid var(--c-border);
+  color: var(--c-amber); font: 800 1.05rem/1 var(--f-head);
+}
 .port-card h3 { font-size: var(--fs-lg); margin: 0; }
 .port-card h3 .en { color: var(--c-text-2); font-size: var(--fs-sm); font-weight: 700; }
 .port-card p { margin: 0; color: var(--c-text-2); }
