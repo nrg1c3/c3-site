@@ -52,11 +52,12 @@ html[dir="rtl"] .hero--div h1 { max-inline-size: 16ch; }
 
 /* شغل القسم */
 .work-grid { display: grid; gap: var(--s-3); margin-block-start: var(--s-5); }
+.work-card { display: flex; flex-direction: column; }
 .work-card h3 { font-size: var(--fs-lg); margin-block-end: var(--s-1); }
 .work-card p { margin: 0; color: var(--c-text-2); }
 .work-link {
   display: inline-flex; align-items: center; gap: var(--s-1); min-block-size: var(--tap);
-  margin-block-start: var(--s-2); color: var(--c-amber); font: 700 var(--fs-sm)/1 var(--f-head); text-decoration: none;
+  margin-block-start: auto; padding-block-start: var(--s-2); color: var(--c-amber); font: 700 var(--fs-sm)/1 var(--f-head); text-decoration: none;
 }
 .work-link svg { inline-size: 1em; block-size: 1em; }
 
