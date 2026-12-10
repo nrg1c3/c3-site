@@ -1,8 +1,8 @@
 /* holding.css — أنماط صفحة المجموعة. كل القيم من tokens.css، منطقية عشان تشتغل RTL وLTR. */
 
 .hero--group h1 { max-inline-size: 24ch; }
-html[dir="rtl"] .hero--group h1 { max-inline-size: 15ch; }
-html[dir="ltr"] .hero--group h1 { max-inline-size: 20ch; }
+html[dir="rtl"] .hero--group h1 { max-inline-size: 20ch; }
+html[dir="ltr"] .hero--group h1 { max-inline-size: 24ch; }
 html[dir="rtl"] .hero--div h1 { max-inline-size: 16ch; }
 .hero--group .lead { margin-block-end: var(--s-2); }
 .hero--group .lead + .lead { margin-block-end: var(--s-5); }
@@ -61,6 +61,8 @@ html[dir="rtl"] .hero--div h1 { max-inline-size: 16ch; }
 .work-link svg { inline-size: 1em; block-size: 1em; }
 
 /* الخطوات */
+.three.plain li { grid-template-columns: 1fr; }
+
 .steps { display: grid; gap: var(--s-2); margin-block-start: var(--s-5); counter-reset: s; }
 .steps li {
   display: grid; grid-template-columns: auto 1fr; align-items: start; gap: var(--s-3);
@@ -85,8 +87,8 @@ html[dir="rtl"] .hero--div h1 { max-inline-size: 16ch; }
   .div-grid, .port-grid, .work-grid { grid-template-columns: 1fr 1fr; }
 }
 @media (min-width: 64rem) {
-  .div-grid { grid-template-columns: repeat(4, 1fr); }
-  .div-grid.small { grid-template-columns: repeat(3, 1fr); }
+  .div-grid { grid-template-columns: repeat(3, 1fr); }
+  .div-grid.small { grid-template-columns: repeat(4, 1fr); }
   .port-grid { grid-template-columns: repeat(3, 1fr); }
   .work-grid { grid-template-columns: repeat(3, 1fr); }
   .mbar { display: none; }
