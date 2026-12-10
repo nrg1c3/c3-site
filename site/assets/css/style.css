@@ -315,6 +315,7 @@ html[dir="rtl"] .field input[type="tel"] { text-align: right; }
 .footer-powered span { display: block; }
 .footer-powered a { color: inherit; text-decoration: none; }
 .footer-powered a:hover, .footer-powered a:focus-visible { color: #fff; text-decoration: underline; }
+.footer-nrg-logo { height: 1.1em; width: auto; display: inline-block; vertical-align: -.18em; margin-inline-end: .45em; }
 
 /* ---------- Floating WhatsApp + booking bar ---------- */
 .wa-float {
